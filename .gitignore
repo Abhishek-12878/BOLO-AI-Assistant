@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+gestureenv/
+
+# Environment
+.env
+
+# API Keys
+google_stt_key.json
+
+# Audio
+*.wav
+*.mp3
+
+# CSV Logs
+prototype/data/*.csv
+
+# Generated files
+prototype/audio/
+prototype/logs/
+
+# VS Code
+.vscode/
+
+# ZIP files
+*.zip
